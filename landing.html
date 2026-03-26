@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor de Texto para Dislexia - Mejora tu Lectura</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1><span class="highlight">Lectura Fácil</span> para Todos</h1>
+            <p>Tu herramienta personalizada para una experiencia de lectura sin barreras.</p>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <h2>Transforma tu Experiencia de Lectura</h2>
+            <p>Descubre cómo nuestra aplicación, diseñada con tipografías especializadas y ayudas visuales, facilita la lectura para personas con dislexia.</p>
+            <a href="#editor-section" class="btn-primary">¡Prueba el Editor Ahora!</a>
+        </div>
+    </section>
+
+    <section id="benefits" class="benefits-section">
+        <div class="container">
+            <h3>Beneficios de la Tipografía OpenDyslexic</h3>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <h4>Claridad Mejorada</h4>
+                    <p>OpenDyslexic utiliza caracteres con bases más pesadas para evitar la rotación y confusión de letras.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>Mayor Espaciado</h4>
+                    <p>El espaciado entre letras y palabras está optimizado para reducir el amontonamiento visual.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>Reconocimiento Rápido</h4>
+                    <p>Diseñada para diferenciar letras similares (b/d, p/q), agilizando el reconocimiento de palabras.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>Menos Fatiga Visual</h4>
+                    <p>Su diseño reduce el esfuerzo ocular, permitiendo sesiones de lectura más largas y cómodas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section">
+        <div class="container">
+            <h3>Características Clave para una Lectura Óptima</h3>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <h4>Guía de Líneas de Colores</h4>
+                    <p>Líneas de color distintivas debajo de cada renglón que cambian progresivamente para guiar tu vista al siguiente.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Puntuación Gráfica y Pausas</h4>
+                    <p>Comas, puntos y otros signos de puntuación son más grandes y con mayor espacio para mejorar el ritmo del discurso.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Musicalidad y Acentuación</h4>
+                    <p>Símbolos visuales (♫) indican palabras con acento, ayudando a la entonación y fluidez de la lectura.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Resaltado de Grafemas Difíciles</h4>
+                    <p>Opcionalmente, las letras 'b', 'd', 'p', 'q' se resaltan en negrita y color para evitar confusiones comunes.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Inicio de Frase Claro</h4>
+                    <p>La primera letra de cada nueva oración se destaca, señalando claramente el comienzo de una nueva idea.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="editor-section" class="editor-section">
+        <div class="container">
+            <h2>Prueba Nuestro Editor Interactivo</h2>
+            <p>Pega tu texto y experimenta los beneficios de nuestras herramientas de lectura en tiempo real.</p>
+            <!-- Editor will be loaded here by JavaScript or directly embedded -->
+            <div class="editor-placeholder">
+                <!-- The editor content from index.html will go here -->
+                <div class="controls">
+                    <label for="font-select">Fuente:</label>
+                    <select id="font-select">
+                        <option value="OpenDyslexic">OpenDyslexic</option>
+                        <option value="Arial">Arial</option>
+                        <option value="Verdana">Verdana</option>
+                        <option value="Comic Sans MS">Comic Sans</option>
+                    </select>
+
+                    <label for="font-size">Tamaño:</label>
+                    <input type="number" id="font-size" value="20" min="10" max="100">
+
+                    <label for="highlight-color">Color de Resaltado:</label>
+                    <input type="color" id="highlight-color" value="#D0021B">
+
+                    <label for="highlight-toggle">Resaltar (b, d, p, q):</label>
+                    <input type="checkbox" id="highlight-toggle" checked>
+                    
+                    <button id="print-button">Imprimir</button>
+                </div>
+                <div class="editor-container">
+                    <textarea id="text-input" placeholder="Pega tu texto aquí..."></textarea>
+                    <div id="text-output" class="output-area"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Lectura Fácil. Todos los derechos reservados.</p>
+            <p>Diseñado para mejorar la accesibilidad de la lectura.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
